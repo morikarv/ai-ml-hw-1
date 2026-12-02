@@ -1,0 +1,21 @@
+year,km_driven,fuel,seller_type,transmission,owner,mileage,engine,max_power,seats
+2010,168000,Diesel,Individual,Manual,First Owner,14.0,2498,112.0,7
+2017,25000,Diesel,Individual,Manual,First Owner,21.5,1497,108.5,5
+2007,218463,Petrol,Individual,Automatic,First Owner,12.9,1799,130.0,5
+2015,173000,Diesel,Individual,Manual,First Owner,25.1,1498,98.6,5
+2011,70000,Petrol,Individual,Manual,Second Owner,16.5,1172,65.0,5
+2019,12584,Diesel,Dealer,Manual,First Owner,16.55,2498,105.0,6
+2011,35000,Petrol,Individual,Manual,First Owner,18.0,995,62.0,5
+2012,70000,Petrol,Individual,Manual,Second Owner,18.5,1197,85.8,5
+2011,72000,Petrol,Individual,Manual,Second Owner,19.7,796,46.3,5
+2016,58000,Diesel,Individual,Manual,First Owner,19.67,1582,126.2,5
+2018,49000,Diesel,Individual,Automatic,First Owner,22.0,1582,126.2,5
+2019,20000,Petrol,Dealer,Automatic,First Owner,22.37,2487,214.56,5
+2017,24500,Diesel,Dealer,Manual,First Owner,25.8,1498,98.6,5
+2009,110000,Petrol,Individual,Manual,First Owner,20.36,1197,78.9,5
+2019,9500,Petrol,Individual,Manual,First Owner,18.16,1196,86.8,5
+2017,17000,Petrol,Individual,Automatic,First Owner,9.5,3604,280.0,5
+2014,25000,Petrol,Individual,Manual,First Owner,16.02,1373,93.7,7
+2012,185000,Diesel,Individual,Manual,Second Owner,19.4,1405,70.0,5
+2014,62200,Petrol,Dealer,Manual,First Owner,17.0,1197,80.0,5
+2011,35000,Petrol,Individual,Manual,First Owner,16.36,1495,93.7,5
